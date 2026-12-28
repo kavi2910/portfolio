@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kavitha S | Aspiring Data Analyst</title>
+<meta name="description" content="Portfolio of Kavitha S, MCA student and aspiring data analyst from Namakkal, Tamil Nadu.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--muted:#55607a;--blue:#2455d6;--sky:#9abdfb;--gold:#e9a21b;--line:#dde5f3}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:#fff;color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3.2rem,10vw,6.8rem);font-weight:800;letter-spacing:-.035em}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:28px}
+h3{font-size:1.5rem;margin-bottom:8px}
+a{color:var(--blue)}
+.w{width:min(1100px,100% - 40px);margin:auto}
+header{position:sticky;top:0;background:#fffffff2;border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.brand{font:800 1.3rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+#menu{display:flex;gap:28px}
+#menu a{color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+#menu a:hover,#menu a.on{color:var(--ink);border-color:var(--gold)}
+#toggle{display:none}
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.role{font-size:1.5rem;font-weight:600;color:var(--blue);margin:14px 0}
+p{max-width:65ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:12px 20px;border:2px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font:600 1rem "Instrument Sans",sans-serif;background:#fff;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--sky)}
+.main{background:var(--ink);color:#fff}
+.photo{display:flex;justify-content:center;align-items:center;padding:18px;background:linear-gradient(145deg,#eef4ff,#f8fbff);border:1px solid var(--line);border-radius:28px;max-width:390px;margin-left:auto;box-shadow:0 18px 45px #14213d14}
+.photo img{display:block;width:100%;max-width:340px;height:430px;margin:auto;border-radius:20px;object-fit:cover;object-position:center 28%;box-shadow:0 12px 28px #14213d24}
+.social{display:flex;gap:18px;margin-top:22px}
+.social a{display:flex;gap:7px;align-items:center;font-weight:600}
+.social svg{width:21px;height:21px;fill:currentColor}
+.skill-intro{color:var(--muted);margin:-12px 0 26px}
+.skill-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.skill-tab{position:relative;text-align:left;min-height:174px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+.skill-tab:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 12px 28px #14213d12}
+.skill-tab[aria-pressed="true"]{border:2px solid var(--blue);background:linear-gradient(145deg,#f4f7ff,#fff);box-shadow:0 12px 28px #2455d61a}
+.skill-number{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#eaf0ff;color:var(--blue);font-weight:800;margin-bottom:14px}
+.skill-tab:nth-child(2) .skill-number{background:#edf5ff;color:#4c83d8}
+.skill-tab:nth-child(3) .skill-number{background:#fff5df;color:#b77a00}
+.skill-tab:nth-child(4) .skill-number{background:#edf0f6;color:var(--ink)}
+.skill-tab h3{font-size:1.25rem;margin-bottom:7px}
+.skill-tab p{font-size:.92rem;color:var(--muted)}
+.skill-detail{margin-top:18px;padding:24px;border-radius:16px;background:var(--ink);color:#fff;display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:center;min-height:150px}
+.skill-detail p{color:#d8e1f4}
+.skill-detail h3{margin-bottom:8px}
+.skill-pills{display:flex;flex-wrap:wrap;gap:10px}
+.skill-pills span{padding:8px 13px;border:1px solid #ffffff40;border-radius:999px;background:#ffffff12;font-weight:600}
+.skill-hint{font-size:.88rem;color:var(--muted);margin-top:12px}
+.project{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:32px;transition:border-color .2s}
+.project:hover{border-color:var(--blue)}
+.project>img{display:block;width:100%;border-bottom:1px solid var(--line)}
+.project-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:22px;background:#f7f9fd;border-top:1px solid var(--line)}
+.project-gallery img{display:block;width:100%;height:290px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 5px 18px #14213d0b}
+.project-gallery img:first-child{grid-column:1/-1;height:440px}
+.gallery-title{padding:22px 22px 0;background:#f7f9fd;font:700 1.2rem "Bricolage Grotesque",sans-serif}
+.project-links a{display:inline-flex;align-items:center;padding:11px 16px;border-radius:7px;background:var(--ink);color:white;text-decoration:none}
+.project-links a:hover{background:var(--blue)}
+.project-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.project-links a{font-weight:600}
+
+.body{padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.body ul{padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{border:1px solid var(--line);border-radius:4px;padding:2px 10px;font-size:.88rem}
+.type{color:var(--muted);margin-bottom:14px}
+.edu{display:grid;grid-template-columns:150px 1fr 130px;gap:20px;padding:26px 0;border-top:2px solid var(--ink)}
+.score{font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--blue);text-align:right}
+.score small{display:block;font:400 .9rem "Instrument Sans",sans-serif;color:var(--muted)}
+footer{padding:28px 0;color:var(--muted)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:760px){
+.skill-tabs{grid-template-columns:1fr 1fr}
+.skill-detail{grid-template-columns:1fr;gap:16px}
+#toggle{display:block;padding:6px 14px}
+#menu{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:18px 20px;border-bottom:1px solid var(--line)}
+#menu.open{display:flex}
+section{padding:56px 0}
+.hero,.body{grid-template-columns:1fr}
+.photo{margin:0 auto;width:min(100%,360px)}
+.photo img{height:400px}
+.project-gallery{grid-template-columns:1fr}
+.project-gallery img,.project-gallery img:first-child{grid-column:auto;height:auto;max-height:420px}
+.edu{grid-template-columns:1fr}
+.score{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.academic-banner{display:flex;justify-content:space-between;gap:12px;padding:13px 22px;background:linear-gradient(100deg,#14213d,#2455d6);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.09em}
+.project-details{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#f8faff}
+.project-details summary{cursor:pointer;color:var(--blue);font-weight:800;list-style:none}
+.project-details summary::-webkit-details-marker{display:none}
+.project-details summary:after{content:'＋';float:right;font-size:1.1rem}
+.project-details[open] summary:after{content:'−'}
+.details-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-top:18px}
+.details-grid h4{margin-bottom:7px;color:var(--ink)}
+.details-grid p,.details-grid li{font-size:.94rem;color:var(--muted)}
+.details-grid ul{padding-left:18px}
+.photo img{width:100%;height:100%;max-height:490px;object-fit:cover;object-position:center 28%;border-radius:28px;box-shadow:0 24px 60px #14213d24}
+.project{box-shadow:0 12px 34px #14213d08}
+.project:hover{transform:translateY(-3px);box-shadow:0 18px 42px #14213d12}
+@media(max-width:700px){.details-grid{grid-template-columns:1fr}.academic-banner{font-size:.7rem}}
+
+
+/* Portfolio refresh: bold editorial layout, polished project showcases and responsive motion */
+:root{--ink:#101b35;--muted:#65708a;--blue:#3457d5;--sky:#dce8ff;--gold:#d9f36a;--line:#e5e9f2;--paper:#f7f8fc;--mint:#eaf4e8}
+body{background:var(--paper);color:var(--ink);font-size:16px;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 8% 8%,#e6edff 0,transparent 34%),radial-gradient(ellipse at 92% 40%,#eef4d9 0,transparent 28%)}
+.w{width:min(1160px,100% - 48px)}
+header{background:#f8f9fcdd;backdrop-filter:blur(18px);border-bottom:1px solid #dfe5f1}
+nav{min-height:76px}.brand{font-size:1.45rem;letter-spacing:-.04em}.brand:after{content:".";color:var(--blue)}
+#menu{gap:24px}#menu a{font-size:.92rem;font-weight:600;padding:7px 0}
+section{padding:104px 0;border-bottom:1px solid #e4e8f0}
+#home{padding:112px 0 120px;position:relative;overflow:hidden}
+#home:after{content:"DATA · DESIGN · DISCOVERY";position:absolute;right:-35px;bottom:22px;font:800 clamp(2rem,6vw,5.5rem) "Bricolage Grotesque";letter-spacing:.04em;color:#e9edf6;white-space:nowrap;z-index:-1}
+.hero{grid-template-columns:1.25fr .8fr;gap:7vw}
+h1{font-size:clamp(4rem,9vw,7.7rem);line-height:.91;letter-spacing:-.075em;max-width:720px}
+.role{display:inline-flex;align-items:center;gap:10px;font-size:1.18rem;color:var(--blue);margin:25px 0 18px;font-weight:800}
+.role:before{content:"";width:28px;height:3px;background:var(--gold);border-radius:9px}
+.hero>div:first-child>p:not(.role){font-size:1.12rem;line-height:1.8;color:#59647e;max-width:550px}
+.btn{border-radius:999px;padding:13px 22px;border:1px solid #cbd4e6;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 24px #17264a20}.btn.main{background:var(--ink);border-color:var(--ink);color:#fff}.btn.main:hover{background:var(--blue)}
+.photo{position:relative;padding:12px;background:#fff;border:1px solid #e1e7f2;border-radius:34px;box-shadow:0 28px 70px #18264b1c;transform:rotate(2deg)}
+
+.photo img{height:480px;max-height:unset;border-radius:25px;object-position:center 25%}
+.social a{text-decoration:none;color:var(--ink);font-size:.94rem}.social a:hover{color:var(--blue)}
+h2{font-size:clamp(2.5rem,5vw,4rem);letter-spacing:-.055em;line-height:1.03;margin-bottom:25px}
+.section-kicker{font-size:.76rem;letter-spacing:.18em;font-weight:900;color:var(--blue);margin-bottom:18px}
+.section-lead{font-size:1.08rem;color:var(--muted);max-width:680px;margin:-8px 0 42px;line-height:1.8}
+#about .w{padding:46px 48px;background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:0 16px 44px #14213d08}
+#about p{font-size:1.06rem;line-height:1.9;color:#5b6680;max-width:850px}
+#skills{background:#111d39;color:#fff}#skills h2{color:#fff}#skills .skill-intro{color:#b8c4df}
+.skill-tab{border-radius:20px;background:#1b2949;border-color:#344361;color:#fff;min-height:185px;padding:23px}
+.skill-tab p{color:#bdc8df}.skill-tab[aria-pressed="true"]{background:#f8faff;color:var(--ink);border:2px solid var(--gold)}.skill-tab[aria-pressed="true"] p{color:var(--muted)}
+.skill-number{background:#e7edff;color:var(--blue);border-radius:13px}.skill-detail{border:1px solid #3b4b6c;border-radius:20px;background:#243352;padding:27px}.skill-detail p{color:#d3def1}.skill-pills span{border-radius:999px;background:#ffffff17}
+#projects{background:#fff}
+.project{border:1px solid #e1e6f0;border-radius:26px;background:#fff;overflow:hidden;margin:34px 0 46px;box-shadow:0 16px 48px #1323440b;transition:transform .3s,box-shadow .3s}
+.project:hover{transform:translateY(-7px);box-shadow:0 28px 64px #13234418;border-color:#c7d3f4}
+.body{padding:clamp(25px,4vw,48px);gap:38px;align-items:start}.body h3{font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:-.035em}.body>div>p:not(.type){color:#5d6880;line-height:1.8}.type{display:inline-flex;padding:6px 12px;border-radius:999px;background:#eef2ff;color:#3457d5;font-weight:800;font-size:.78rem;letter-spacing:.03em}
+.tags span{border-radius:999px;background:#f5f7fb;border-color:#e3e8f2;padding:5px 12px;font-weight:600;color:#53607a}
+.project-links a{border-radius:999px;padding:12px 18px;background:var(--blue);transition:transform .2s,background .2s}.project-links a:hover{background:var(--ink);transform:translateY(-2px)}
+.project-details{border-radius:16px;background:#f8f9fd;border-color:#e5eaf4;padding:16px 18px}.project-details summary{font-size:.96rem}.details-grid{gap:20px}.details-grid h4{font-size:1rem}.academic-banner{padding:16px 28px;background:linear-gradient(100deg,#111d39,#3457d5);letter-spacing:.15em}.academic-project .type{background:#eff7df;color:#47610c}
+.gallery-title{padding:28px 30px 0;background:#f4f6fb;font-size:1.35rem}.project-gallery{padding:22px 28px 30px;background:#f4f6fb;grid-template-columns:1fr 1fr;gap:18px}.output-shot{margin:0;min-width:0;background:#fff;border:1px solid #e0e6f1;border-radius:17px;overflow:hidden;box-shadow:0 8px 22px #14213d0a}.featured-shot{grid-column:1/-1}.shot-open{display:block;position:relative;width:100%;padding:10px;border:0;background:#e9edf5;cursor:zoom-in;overflow:hidden}.shot-open img{display:block;width:100%;height:270px;object-fit:contain;background:#fff;border-radius:9px;transition:transform .35s}.featured-shot .shot-open img{height:420px}.shot-open:hover img{transform:scale(1.025)}.zoom-hint{position:absolute;right:22px;bottom:20px;padding:8px 12px;border-radius:999px;background:#111d39e8;color:#fff;font-size:.78rem;font-weight:700;opacity:0;transform:translateY(5px);transition:.2s}.shot-open:hover .zoom-hint,.shot-open:focus-visible .zoom-hint{opacity:1;transform:none}.output-shot figcaption{display:flex;justify-content:space-between;gap:12px;padding:14px 17px;font-size:.86rem}.output-shot figcaption b{color:var(--ink)}.output-shot figcaption span{color:var(--muted);text-align:right}
+.edu{border-top:1px solid #dce2ed;padding:32px 0;align-items:center}.edu h3{font-size:1.35rem}.score{background:#edf2ff;border-radius:18px;padding:12px;color:var(--blue)}
+#resume{background:#edf1fa}#resume .w{padding:36px 42px;border-radius:26px;background:#fff;box-shadow:0 14px 40px #14213d0b}#resume p{color:var(--muted)}
+#contact{background:#111d39;color:#fff}#contact h2{color:#fff}#contact p{color:#c8d2e7;line-height:2}#contact a{color:#d9f36a}#contact .btn{color:var(--ink)}#contact .btn.main{color:#fff}#contact .btn:not(.main){background:#fff}
+footer{background:#0b1429;color:#aeb9d0}footer a{color:#d9f36a}
+.scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:20;background:transparent}.scroll-progress span{display:block;width:0;height:100%;background:var(--gold)}
+.image-viewer{width:min(1100px,94vw);max-width:none;max-height:92vh;margin:auto;padding:18px;border:0;border-radius:20px;background:#101b35;color:#fff;box-shadow:0 30px 100px #0008}.image-viewer::backdrop{background:#081126d9;backdrop-filter:blur(7px)}.image-viewer img{display:block;width:100%;max-height:78vh;object-fit:contain;background:#fff;border-radius:10px}.image-viewer p{padding:10px 4px 0;color:#cbd5e8;font-size:.85rem}.viewer-close{position:absolute;right:25px;top:24px;width:42px;height:42px;border:0;border-radius:50%;background:var(--gold);color:#111d39;font-size:1.7rem;line-height:1;cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.w{width:min(100% - 32px,600px)}section{padding:70px 0}#home{padding:72px 0 85px}.hero{gap:38px}h1{font-size:clamp(3.7rem,17vw,5.5rem)}.photo{max-width:340px;margin:0 auto}.photo img{height:390px}.body{grid-template-columns:1fr}.project-gallery{grid-template-columns:1fr;padding:15px}.featured-shot{grid-column:auto}.featured-shot .shot-open img,.shot-open img{height:auto;max-height:360px}.output-shot figcaption{display:block}.output-shot figcaption span{display:block;text-align:left;margin-top:3px}.gallery-title{padding:22px 18px 0}#about .w,#resume .w{padding:28px 22px}#menu{gap:14px}#menu a{padding:4px 0}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.project,.shot-open img{transition:none}}
+
+body:before{background:radial-gradient(ellipse at 8% 8%,#e2edff 0,transparent 36%),radial-gradient(ellipse at 92% 24%,#e5f7ee 0,transparent 32%),radial-gradient(ellipse at 12% 78%,#fff0df 0,transparent 30%),radial-gradient(ellipse at 88% 88%,#f0eaff 0,transparent 30%)}
+
+/* Profile portrait fix: preserve the source photo's native proportions. */
+.photo{
+  width:min(100%, 380px);
+  margin-left:auto;
+  padding:12px;
+  border-radius:28px;
+  transform:none;
+}
+.photo img{
+  display:block;
+  width:100%;
+  max-width:none;
+  height:auto;
+  aspect-ratio:1106 / 1422;
+  object-fit:cover;
+  object-position:50% 28%;
+  border-radius:20px;
+}
+@media (min-width:761px) and (max-width:1024px){
+  .photo{
+    width:min(100%, 320px);
+    margin-inline:auto;
+  }
+}
+@media (max-width:760px){
+  .photo{
+    width:min(76vw, 270px);
+    margin:0 auto;
+    padding:9px;
+    border-radius:24px;
+  }
+  .photo img{
+    width:100%;
+    height:auto;
+    aspect-ratio:1106 / 1422;
+    object-position:50% 28%;
+    border-radius:17px;
+  }
+}
+@media (max-width:380px){
+  .photo{width:min(72vw, 235px)}
+}
+
+
+/* Contact section readability refresh: soft light palette, no full-black block. */
+#contact{
+  background:linear-gradient(135deg,#eef5ff 0%,#f7f9ff 52%,#edf7ff 100%);
+  color:#14213d;
+  position:relative;
+  overflow:hidden;
+}
+#contact::before{
+  content:"";position:absolute;width:340px;height:340px;right:-120px;top:-150px;
+  border-radius:50%;background:radial-gradient(circle,#c9ddff99 0%,#c9ddff00 70%);pointer-events:none;
+}
+#contact .w{
+  position:relative;z-index:1;padding:clamp(28px,5vw,58px);
+  background:rgba(255,255,255,.88);border:1px solid #dce7f8;border-radius:28px;
+  box-shadow:0 22px 60px rgba(32,69,125,.10);
+}
+#contact h2{color:#14213d;margin-bottom:24px}
+#contact p{color:#53627c;line-height:2.05;font-size:clamp(1rem,1.6vw,1.12rem)}
+#contact p a{color:#2455d6;text-decoration-thickness:1.5px;text-underline-offset:4px;font-weight:600;overflow-wrap:anywhere}
+#contact p a:hover{color:#163a9e}
+#contact .btns{gap:14px}
+#contact .btn{min-height:48px;border-radius:999px;padding:11px 22px;border:1px solid #cbd8ee;color:#14213d;background:#fff;box-shadow:0 5px 16px rgba(32,69,125,.07)}
+#contact .btn.main{background:#2455d6;border-color:#2455d6;color:#fff}
+#contact .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(36,85,214,.16)}
+footer{background:#eaf0fa;color:#596782;border-top:1px solid #dce5f3}
+footer a{color:#2455d6}
+@media(max-width:760px){
+  #contact{padding:58px 0}
+  #contact .w{padding:28px 22px;border-radius:22px}
+  #contact h2{font-size:clamp(2.5rem,12vw,3.5rem)}
+  #contact .btns{align-items:stretch}
+  #contact .btn{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+<header><nav class="w">
+<a class="brand" href="#home">Kavitha S</a>
+<button class="btn" id="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+<div id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section id="home"><div class="w hero">
+<div>
+<h1>Kavitha S</h1>
+<p class="role">Aspiring Data Analyst</p>
+<p>I’m an MCA student from Namakkal, Tamil Nadu, learning to turn raw data into clear answers with Python, SQL and visualisation tools.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="assets/Kavitha Resume.pdf" download>Download resume</a></div>
+<div class="social">
+<a href="https://github.com/kavi2910" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.5 15.6c.4.1.5-.2.5-.4v-1.5c-2.200.5-2.700-1-2.700-1-.4-.9-.9-1.200-.9-1.200-.7-.5.1-.5.1-.5.8.1 1.200.8 1.200.8.7 1.300 1.900.9 2.300.7.1-.5.3-.9.5-1.100-1.800-.2-3.600-.9-3.600-4 0-.9.3-1.600.8-2.100-.1-.2-.4-1 .1-2.100 0 0 .7-.2 2.200.8a7.500 7.500 0 0 1 4 0c1.500-1 2.200-.8 2.200-.8.5 1.100.2 1.900.1 2.100.5.6.8 1.300.8 2.100 0 3.100-1.900 3.700-3.700 3.900.3.300.6.800.6 1.500v2.200c0 .2.100.5.6.400A8 8 0 0 0 8 0Z"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/kavitha-selvaraj-744072281" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 0h14l1 1v14l-1 1H1l-1-1V1zm1.500 6v7.500h2.300V6zm1.200-3.600a1.300 1.300 0 1 0 0 2.700 1.300 1.300 0 0 0 0-2.700zM6.400 6v7.500h2.300V9.800c0-1 .2-1.900 1.400-1.900s1.200 1.100 1.200 2v3.600h2.300V9.400c0-2-.4-3.600-2.800-3.600-1.100 0-1.900.6-2.200 1.200V6z"/></svg>LinkedIn</a>
+</div>
+</div>
+<div class="photo"><img src="assets/kavitha.jpg" alt="Portrait of Kavitha S" width="1106" height="1422"></div>
+</div></section>
+
+<section id="about"><div class="w">
+<h2>About me</h2>
+<p>I’m pursuing my Master of Computer Applications at Vivekanandha College of Arts and Sciences for Women, after completing my BCA there. My focus is data analytics and AI.</p><br>
+<p>My personal project is a dengue analytics and forecasting dashboard built with synthetic sample data. As part of my MCA academic work, I am developing Uzhavan Market, a bilingual marketplace concept that connects farmers with buyers. I’m looking for an entry-level role where I can apply these skills and keep learning from real problems.</p>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Skills I use to explore data</h2>
+<p class="skill-intro">Choose a stage to see the tools and concepts connected to my learning journey.</p>
+<div class="skill-tabs" role="group" aria-label="Explore skills by data workflow">
+<button class="skill-tab" type="button" data-skill="query" aria-pressed="true">
+<span class="skill-number">01</span><h3>Query</h3><p>Retrieve and work with data</p>
+</button>
+<button class="skill-tab" type="button" data-skill="analyse" aria-pressed="false">
+<span class="skill-number">02</span><h3>Analyse</h3><p>Clean, prepare and explore</p>
+</button>
+<button class="skill-tab" type="button" data-skill="visualise" aria-pressed="false">
+<span class="skill-number">03</span><h3>Visualise</h3><p>Turn findings into clear visuals</p>
+</button>
+<button class="skill-tab" type="button" data-skill="predict" aria-pressed="false">
+<span class="skill-number">04</span><h3>Predict</h3><p>Learn patterns and forecast</p>
+</button>
+</div>
+<div class="skill-detail" id="skill-detail" aria-live="polite">
+<div><h3 id="skill-detail-title">Query</h3><p id="skill-detail-description">Retrieve the data needed to answer a question.</p></div>
+<div class="skill-pills" id="skill-detail-tools"><span>SQL</span></div>
+</div>
+<p class="skill-hint">Select any card to explore that skill area.</p>
+</div></section>
+
+<section id="projects"><div class="w">
+<div class="section-kicker">SELECTED WORK · 02 PROJECTS</div><h2>Projects that turn ideas<br>into working experiences.</h2><p class="section-lead">Explore the goal, tools and real interface outputs behind each project. Select any screenshot to inspect it clearly.</p>
+<article class="project">
+<div class="body"><div>
+<h3>Dengue Analytics &amp; Forecast Dashboard</h3><p class="type">Personal Project</p>
+<p>An interactive dashboard for exploring dengue data by month and district, with a next-month forecast for educational use. It runs on synthetic sample data.</p>
+<div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Streamlit</span><span>Plotly</span></div>
+<details class="project-details"><summary>View project details</summary><div class="details-grid"><div><h4>Objective</h4><p>Explore sample dengue case data and present trends in an interactive dashboard.</p></div><div><h4>Analysis workflow</h4><ul><li>Data cleaning and preprocessing</li><li>Monthly trend analysis</li><li>District-level comparison</li><li>Sample next-month forecast</li></ul></div><div><h4>Forecast note</h4><p>The dashboard uses synthetic sample data for demonstration and learning; it is not a clinical or public-health decision tool.</p></div></div></details>
+<div class="project-links"><a href="https://github.com/kavi2910/dengue-analytics-forecast-dashboard-" target="_blank" rel="noopener">View source code on GitHub ↗</a></div>
+</div><ul><li>Data cleaning and preprocessing</li><li>Interactive monthly visualisations</li><li>District-wise comparisons</li><li>Next-month forecast using Random Forest Regression</li></ul></div>
+<h4 class="gallery-title">Project Output</h4>
+<div class="project-gallery" aria-label="Dengue dashboard output screenshots">
+<figure class="output-shot featured-shot"><button class="shot-open" type="button" data-full="assets/dengue-dashboard-1.png" aria-label="View dashboard overview screenshot"><img src="assets/dengue-dashboard-1.png" alt="Dashboard overview showing sample case metrics and monthly case trend" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>01 / Dashboard overview</b><span>Key metrics and monthly trend</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/dengue-dashboard-2.png" aria-label="View district comparison screenshot"><img src="assets/dengue-dashboard-2.png" alt="District comparison chart and data quality audit table" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>02 / District analysis</b><span>Comparisons and data quality</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/dengue-dashboard-3.png" aria-label="View forecast output screenshot"><img src="assets/dengue-dashboard-3.png" alt="Next-month forecast metrics and dashboard data sections" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>03 / Forecast view</b><span>Demo forecast and data sections</span></figcaption></figure>
+</div>
+</article>
+<article class="project academic-project">
+<div class="academic-banner"><span>ACADEMIC PROJECT</span><span>01 · MCA</span></div>
+<div class="body"><div>
+<h3>Uzhavan Market – Direct Farmer–Buyer Marketplace</h3><p class="type">MCA Academic Project</p>
+<p>A web-based agricultural marketplace designed to help farmers present their products online and connect directly with buyers. The project focuses on improving product discovery and communication between farmers and customers.</p>
+<div class="tags"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>PostgreSQL</span></div>
+<details class="project-details"><summary>View project details</summary><div class="details-grid">
+<div><h4>Objective</h4><p>Build a user-friendly digital marketplace that supports direct communication between farmers and buyers.</p></div>
+<div><h4>Key modules</h4><ul><li>Farmer and buyer registration/login</li><li>Farmer product listing and management</li><li>Marketplace browsing and product search</li><li>Cart, checkout and order information</li><li>Farmer dashboard for sales and order activity</li></ul></div>
+<div><h4>Accessibility</h4><p>Tamil and English interface support, with a click-to-start Tamil voice assistant concept to help users navigate and interact with the application.</p></div>
+<div><h4>My project focus</h4><p>Frontend development, user interface flows, bilingual experience and integration with Supabase-backed application data.</p></div>
+</div></details>
+</div><ul><li>Direct farmer-to-buyer product discovery</li><li>Role-based farmer and buyer experiences</li><li>Product and order workflows</li><li>Sales and activity overview for farmers</li><li>Bilingual user interface</li></ul></div>
+<h4 class="gallery-title">Uzhavan Market – Academic Project Outputs</h4>
+<div class="project-gallery" aria-label="Uzhavan Market academic project output screenshots">
+<figure class="output-shot featured-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-home-hero.png" aria-label="View Home page – farmer marketplace introduction screenshot"><img src="assets/uzhavan-home-hero.png" alt="Home page – farmer marketplace introduction" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>01 / Home page – farmer marketplace introduction</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-product-showcase.png" aria-label="View Home page – product showcase screenshot"><img src="assets/uzhavan-product-showcase.png" alt="Home page – product showcase" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>02 / Home page – product showcase</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-home-products.png" aria-label="View Home page – product listings screenshot"><img src="assets/uzhavan-home-products.png" alt="Home page – product listings" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>03 / Home page – product listings</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-marketplace.png" aria-label="View Marketplace page screenshot"><img src="assets/uzhavan-marketplace.png" alt="Marketplace page" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>04 / Marketplace page</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-product-detail.png" aria-label="View Product detail page screenshot"><img src="assets/uzhavan-product-detail.png" alt="Product detail page" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>05 / Product detail page</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-farmer-dashboard.png" aria-label="View Farmer dashboard screenshot"><img src="assets/uzhavan-farmer-dashboard.png" alt="Farmer dashboard" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>06 / Farmer dashboard</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-buyer-purchase-details.png" aria-label="View Buyer purchase details screenshot"><img src="assets/uzhavan-buyer-purchase-details.png" alt="Buyer purchase details" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>07 / Buyer purchase details</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-admin-dashboard.png" aria-label="View Admin dashboard screenshot"><img src="assets/uzhavan-admin-dashboard.png" alt="Admin dashboard" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>08 / Admin dashboard</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-tamil-home.png" aria-label="View Tamil interface – home page screenshot"><img src="assets/uzhavan-tamil-home.png" alt="Tamil interface – home page" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>09 / Tamil interface – home page</b><span>Actual project output</span></figcaption></figure>
+<figure class="output-shot"><button class="shot-open" type="button" data-full="assets/uzhavan-tamil-marketplace.png" aria-label="View Tamil interface – marketplace screenshot"><img src="assets/uzhavan-tamil-marketplace.png" alt="Tamil interface – marketplace" loading="lazy"><span class="zoom-hint">↗ View full output</span></button><figcaption><b>10 / Tamil interface – marketplace</b><span>Actual project output</span></figcaption></figure>
+</div>
+</article>
+</div></section>
+
+<section id="education"><div class="w">
+<h2>Education</h2>
+<div class="edu"><strong>2025–2027</strong><div><h3>Master of Computer Applications</h3><p>Vivekanandha College of Arts and Sciences for Women (Autonomous), Tiruchengode<br>Periyar University. Currently pursuing.</p></div><div class="score">8.0<small>CGPA</small></div></div>
+<div class="edu"><strong>2022–2025</strong><div><h3>Bachelor of Computer Applications</h3><p>Vivekanandha College of Arts and Sciences for Women (Autonomous), Tiruchengode<br>Periyar University</p></div><div class="score">7.2<small>CGPA</small></div></div>
+</div></section>
+
+<section id="resume"><div class="w">
+<h2>Resume</h2><p>Read it in your browser or keep a copy.</p>
+<div class="btns"><a class="btn" href="assets/Kavitha Resume.pdf" target="_blank">View resume</a><a class="btn main" href="assets/Kavitha Resume.pdf"download>Download resume</a></div>
+</div></section>
+
+<section id="contact"><div class="w">
+<h2>Let’s talk</h2>
+
+<p><a href="mailto:kavithaselvaraj294@gmail.com">kavithaselvaraj294@gmail.com</a><br><a href="tel:+918220399496">+91 82203 99496</a><br>Namakkal, Tamil Nadu</p>
+<div class="btns"><a class="btn main" href="mailto:kavithaselvaraj294@gmail.com">Email me</a><button class="btn" id="copy">Copy email address</button></div>
+</div></section>
+</main>
+<div class="scroll-progress" aria-hidden="true"><span id="progress-fill"></span></div>
+<dialog class="image-viewer" id="image-viewer"><button class="viewer-close" id="viewer-close" aria-label="Close image">×</button><img id="viewer-image" src="" alt="Expanded project output"><p>Project output preview · Click × or press Escape to close</p></dialog>
+<footer><div class="w">© 2026 Kavitha S. <a href="#home">Back to top</a></div></footer>
+<script>
+const menu=document.getElementById('menu'),toggle=document.getElementById('toggle');
+toggle.onclick=()=>toggle.setAttribute('aria-expanded',menu.classList.toggle('open'));
+menu.onclick=()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded',false)};
+const links=[...menu.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+
+const skillContent={
+ query:{title:'Query',description:'Retrieve the data needed to answer a question and organise it for analysis.',tools:['SQL']},
+ analyse:{title:'Analyse',description:'Prepare datasets, explore patterns and work with structured information.',tools:['Python','Pandas','NumPy','Microsoft Excel']},
+ visualise:{title:'Visualise',description:'Present trends and comparisons through clear charts and interactive reports.',tools:['Power BI','Tableau','Plotly']},
+ predict:{title:'Predict',description:'Explore how machine learning models can learn patterns from data and support forecasting.',tools:['Machine Learning (ML)','Scikit-learn','Regression','Artificial Intelligence (AI)']}
+};
+const skillButtons=[...document.querySelectorAll('.skill-tab')];
+skillButtons.forEach(button=>button.addEventListener('click',()=>{
+ const selected=skillContent[button.dataset.skill];
+ skillButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+ document.getElementById('skill-detail-title').textContent=selected.title;
+ document.getElementById('skill-detail-description').textContent=selected.description;
+ const tools=document.getElementById('skill-detail-tools');
+ tools.replaceChildren(...selected.tools.map(name=>{const pill=document.createElement('span');pill.textContent=name;return pill;}));
+}));
+// Screenshot lightbox for detailed output inspection
+const viewer=document.getElementById('image-viewer'),viewerImage=document.getElementById('viewer-image');
+document.querySelectorAll('.shot-open').forEach(button=>button.addEventListener('click',()=>{viewerImage.src=button.dataset.full;viewerImage.alt=button.querySelector('img').alt;viewer.showModal()}));
+document.getElementById('viewer-close').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()});
+// Subtle reveal animation and reading progress indicator
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('section,.project').forEach(element=>{element.classList.add('reveal');revealObserver.observe(element)});
+const progressFill=document.getElementById('progress-fill');
+function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;progressFill.style.width=(max>0?scrollY/max*100:0)+'%'}
+addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('kavithaselvaraj294@gmail.com');e.target.textContent='Email address copied'}catch{e.target.textContent='Copy failed. Select the address above'}};
+</script>
+</body>
+</html>
